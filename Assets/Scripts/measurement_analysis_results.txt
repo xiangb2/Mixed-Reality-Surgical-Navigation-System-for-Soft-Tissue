@@ -1,0 +1,95 @@
+Cluster 1: (-33.376, 107.230, -22.059)
+Cluster 2: (-20.653, 58.458, -18.281)
+Cluster 3: (-49.075, 60.342, 84.363)
+Cluster 4: (-10.526, 162.426, -18.743)
+Cluster 5: (-40.979, 59.186, 32.306)
+Cluster 6: (-34.275, 111.313, 84.167)
+Cluster 7: (-10.027, 161.329, 85.745)
+Cluster 8: (-29.511, 161.205, 31.015)
+Cluster 9: (-62.072, 109.811, 29.177)
+
+Cluster 1:
+Center (mm): (-33.376, 107.230, -22.059)
+Number of points: 161
+Mean distance to center (mm): 0.677
+Max distance to center (mm): 1.191
+Min distance to center (mm): 0.163
+Std dev of distances (mm): 0.258
+Std dev of coordinates (mm): (0.446, 0.379, 0.430)
+
+Cluster 2:
+Center (mm): (-20.653, 58.458, -18.281)
+Number of points: 151
+Mean distance to center (mm): 0.416
+Max distance to center (mm): 0.823
+Min distance to center (mm): 0.135
+Std dev of distances (mm): 0.179
+Std dev of coordinates (mm): (0.167, 0.157, 0.392)
+
+Cluster 3:
+Center (mm): (-49.075, 60.342, 84.363)
+Number of points: 148
+Mean distance to center (mm): 0.913
+Max distance to center (mm): 2.360
+Min distance to center (mm): 0.104
+Std dev of distances (mm): 0.631
+Std dev of coordinates (mm): (0.357, 0.207, 1.033)
+
+Cluster 4:
+Center (mm): (-10.526, 162.426, -18.743)
+Number of points: 187
+Mean distance to center (mm): 1.080
+Max distance to center (mm): 3.256
+Min distance to center (mm): 0.058
+Std dev of distances (mm): 0.686
+Std dev of coordinates (mm): (1.057, 0.468, 0.556)
+
+Cluster 5:
+Center (mm): (-40.979, 59.186, 32.306)
+Number of points: 187
+Mean distance to center (mm): 0.613
+Max distance to center (mm): 1.614
+Min distance to center (mm): 0.114
+Std dev of distances (mm): 0.342
+Std dev of coordinates (mm): (0.326, 0.257, 0.568)
+
+Cluster 6:
+Center (mm): (-34.275, 111.313, 84.167)
+Number of points: 155
+Mean distance to center (mm): 0.735
+Max distance to center (mm): 2.035
+Min distance to center (mm): 0.182
+Std dev of distances (mm): 0.367
+Std dev of coordinates (mm): (0.680, 0.339, 0.318)
+
+Cluster 7:
+Center (mm): (-10.027, 161.329, 85.745)
+Number of points: 171
+Mean distance to center (mm): 0.974
+Max distance to center (mm): 2.549
+Min distance to center (mm): 0.191
+Std dev of distances (mm): 0.456
+Std dev of coordinates (mm): (0.842, 0.188, 0.647)
+
+Cluster 8:
+Center (mm): (-29.511, 161.205, 31.015)
+Number of points: 163
+Mean distance to center (mm): 1.421
+Max distance to center (mm): 2.628
+Min distance to center (mm): 0.187
+Std dev of distances (mm): 0.680
+Std dev of coordinates (mm): (0.567, 0.238, 1.455)
+
+Cluster 9:
+Center (mm): (-62.072, 109.811, 29.177)
+Number of points: 147
+Mean distance to center (mm): 0.848
+Max distance to center (mm): 1.695
+Min distance to center (mm): 0.126
+Std dev of distances (mm): 0.311
+Std dev of coordinates (mm): (0.579, 0.269, 0.642)
+
+Overall Statistics:
+Mean distance to cluster centers (mm): 0.853
+Max distance to any cluster center (mm): 3.256
+Average std dev of distances (mm): 0.435
